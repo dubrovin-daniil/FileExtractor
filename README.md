@@ -1,4 +1,4 @@
-# FolderFlattener
+# FileExtractor
 
 A simple and efficient command-line tool written in C# designed to clean up nested directory structures. It automatically moves all files from subfolders into a single parent (root) folder and removes the empty subdirectories.
 
@@ -9,6 +9,6 @@ A simple and efficient command-line tool written in C# designed to clean up nest
 * **Safe Cleanup:** Only deletes subfolders after successfully processing the files.
 
 ## How to Use
-1. Download the latest `FolderFlattener.exe` from the **Releases** section.
+1. Download the latest `FileExtractor.exe` from the **Releases** section.
 2. Run the application.
 3. Paste or type the full path to your target root folder and press **Enter**.
